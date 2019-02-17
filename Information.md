@@ -4,7 +4,7 @@
 ## Features
 ### GUI
 #### Loading screen
-*On launch you will see loading screen instead of skybox.*
+*On launch you will see a loading screen instead of skybox.*
 #### Main menu:
   * **New styled GUI elements**
   * **Removed useless buttons and labels**
@@ -17,7 +17,7 @@
   * **FPS**
     * *Shows FPS in the top left corner.*
   * **FPS Lock**
-    * *Locks your FPS. Cannot be less than 50. Use "0" to disable,*
+    * *Locks your FPS. Cannot be less than 50. Use "0" to disable it.*
   * **Mipmapping**
     * *Increases skins quality.*
   * **Anisotropic Filtering**
@@ -49,41 +49,41 @@
   * **Wind**
     * *Applies Wind effect when you fly.*
   * **Blur**
-    * *Applies Blur effect. Doesn't depends on **Quality** anymore.*
+    * *Applies Blur effect. Doesn't depend on Quality anymore.*
 ##### Audio settings
 *Everything here explains itself.*
 ##### Skins
 ###### Human
   * **Increased sets count**
-    * *Now you have 5 sets. Why not infinite? I'm lazy ass. ❤️*
+    * *Now you have 5 sets. Why not infinite? I'm a lazy ass. ❤️*
   * **Rename feature.**
     * *Name each set as you want. "My best skin set in the worse mod" for example!*
   * **Better blade trails.**
-    * *They are not blinks/glitches anymore!*
+    * *They don't blink/glitch anymore!*
     * **HD Trails**
       * *Makes them water-like*
     * **Frame Rate**
-      * *The more value, the longer trails will be. Set 120 for the best appearance.*
+      * *The bigger the value, the longer the trails will be. Set 120 for the best appearance.*
     * **Fade Time**
       * *The more value, the more they will follow your pretty butt.❤️*
 ###### Locations
   * **Unlimited sets count**
-    * *Create as much as you want!*
+    * *Create as many as you want!*
   * **Rename feature**
-    * *Wasn't it already before?*
+    * *As already stated before.*
   * **Fog & Ambient control**
-    * *Set unique Ambient & Fog settings for each skin set. Fog works even on city!*
+    * *Set unique Ambient & Fog settings for each skin set. Fog works on city as well!*
   * **Particles**
-    * *Creates beautiful particles in the air. Affects a lot on your performance!*
+    * *Creates beautiful particles in the air. Affects a lot your performance!*
 #### Game Settings
 * **Static FOV**
-  * *As you could notice this game has dynamic FOV which is increases when you have some speed. With this feature you can set your own static FOV that will not be changed.*
+  * *As you could notice this game has dynamic FOV which increases when you have some speed. With this feature you can set your own static FOV that will not be changed.*
 * **UI**
-  * *Hides all UI. Restart requires. Bugged in Multiplayer, you need to restart after choosing character.*
+  * *Hides all UI. Requires restart. Bugged in Multiplayer, you need to restart after had chosen the character.*
 * **Chat**
   * *Hides chat.*
 * **RC Formatting**
-    * Ignores all chat settings below, and makes your chat is RC-like.*
+    * *Ignores all the chat settings below, and makes your chat similar to RC's.*
 * **Damage Feed**
   * *Damage Feed counter from RRC. Counts your total damage for the last 8 seconds. Multiplayer/Offline only*
 * **Body Lean**
@@ -93,13 +93,13 @@
 * **No Clip**
   * *Disables clipping with objects.*
 * **Bouncy**
-  * **You will not lose velocity on collision**
+  * **You will not lose speed on collision.**
 * **Rebind + Double Tap**
   * *In the classic RC you cannot use Dash with double tap if Dash Rebind enabled. Now you can.*
 * **Force**
   * *How strong Dash will be.*
 * **Delay**
-  * *How fast can you use dash. Try to enable Dash Rebind, set 0.01 Delay value and then hold the Rebind button.*
+  * *How fast you can use dash. Try to enable Dash Rebind, set 0.01 Delay value and then hold the Rebind button.*
 * **Infinite Resources**
   * *Explains itself. Guns do not need to reload tho.*
 
@@ -107,9 +107,9 @@
 
 ### Commands
 * **/tp <id>**
-  * *Teleports to the <id> player. It also remembers this player for using with TP [hotkey](#hotkeys).*
+  * *Teleports to the player. It also remembers this player if used with TP [hotkey](#hotkeys).*
 * **/time <time>**
-  * *Sets <time> time on the server. Much better than adding time, isn't it?*
+  * *Sets time on the server. Much better than adding time, isn't it?*
 * **/reconnect**
   * *Explains itself.*
 * **/clean or /clear**
@@ -145,13 +145,13 @@
 
 ### Server
 * **Auto-Reconnect**
-  * *If you will be disconnected*
+  * *If you will be disconnected from someone.*
 
 ***
 
 ### Unsorted
 * **AHSS Damage Speedometer**
-  * *Both single and double shoot.*
+  * *Both single and double shots.*
 * **Offline Mode**
   * *Bottom center button in the Multiplayer.*
 * **Better Camera Control**
