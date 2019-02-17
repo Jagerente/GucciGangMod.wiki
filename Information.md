@@ -43,7 +43,7 @@
   * **Shadow Cascades**
     * *A higher number of cascades gives better quality but at the expense of processing overhead.*
   * **Ambient**
-    * *You can set your own ambient for each daytime. But it's better to make a special skin set and change it there. Read [Location](#Locations).*
+    * *You can set your own ambient for each daytime. But it's better to make a special skin set and change it there. Read [Locations](#Locations).*
   * **Fog**
     * *You can set your own fog settings. Forest only. To change City's Fog use [Locations](#Locations).*
   * **Wind**
