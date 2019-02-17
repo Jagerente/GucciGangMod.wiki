@@ -1,8 +1,6 @@
 # GucciGangMod
 ![Art by Bishop](https://i.imgur.com/72NvqqP.png)
 > Here you can find all changes i did of all time with full description of all features.
-***
-
 ## Features
 ### GUI
 #### Loading screen
@@ -53,29 +51,111 @@
   * **Blur**
     * *Applies Blur effect. Doesn't depends on **Quality** anymore.*
 ##### Audio settings
+*Everything here explains itself.*
 ##### Skins
 ###### Human
+  * **Increased sets count**
+    * *Now you have 5 sets. Why not infinite? I'm lazy ass. ❤️*
+  * **Rename feature.**
+    * *Name each set as you want. "My best skin set in the worse mod" for example!*
+  * **Better blade trails.**
+    * *They are not blinks/glitches anymore!*
+    * **HD Trails**
+      * *Makes them water-like*
+    * **Frame Rate**
+      * *The more value, the longer trails will be. Set 120 for the best appearance.*
+    * **Fade Time**
+      * *The more value, the more they will follow your pretty butt.❤️*
 ###### Locations
-###### Titans 
-### Gameplay
-* Infinite resources:
-  * Gas
-  * Blades
-  * Bullets
-* No clip
-* No gravity
-* Teleport:
-  * At cursor
-  * To the player
-* Bouncy
-  * *You will not lose velocity on collision*
+  * **Unlimited sets count**
+    * *Create as much as you want!*
+  * **Rename feature**
+    * *Wasn't it already before?*
+  * **Fog & Ambient control**
+    * *Set unique Ambient & Fog settings for each skin set. Fog works even on city!*
+  * **Particles**
+    * *Creates beautiful particles in the air. Affects a lot on your performance!*
+#### Game Settings
+* **Static FOV**
+  * *As you could notice this game has dynamic FOV which is increases when you have some speed. With this feature you can set your own static FOV that will not be changed.*
+* **UI**
+  * *Hides all UI. Restart requires. Bugged in Multiplayer, you need to restart after choosing character.*
+* **Chat**
+  * *Hides chat.*
+* **RC Formatting**
+    * Ignores all chat settings below, and makes your chat is RC-like.*
+* **Damage Feed**
+  * *Damage Feed counter from RRC. Counts your total damage for the last 8 seconds. Multiplayer/Offline only*
+* **Body Lean**
+  * *Switch if off for legacy movement.*
+* **No Gravity**
+  * *Disables gravitation.*
+* **No Clip**
+  * *Disables clipping with objects.*
+* **Bouncy**
+  * **You will not lose velocity on collision**
+* **Rebind + Double Tap**
+  * *In the classic RC you cannot use Dash with double tap if Dash Rebind enabled. Now you can.*
+* **Force**
+  * *How strong Dash will be.*
+* **Delay**
+  * *How fast can you use dash. Try to enable Dash Rebind, set 0.01 Delay value and then hold the Rebind button.*
+* **Infinite Resources**
+  * *Explains itself. Guns do not need to reload tho.*
+
+***
+
+### Commands
+* **/tp <id>**
+  * *Teleports to the <id> player. It also remembers this player for using with TP [hotkey](#hotkeys).*
+* **/time <time>**
+  * *Sets <time> time on the server. Much better than adding time, isn't it?*
+* **/reconnect**
+  * *Explains itself.*
+* **/clean or /clear**
+  * *Cleans your chat. Add one more "/" to clean all chat.*
+
+***
+
+### HotKeys
+* **[B]**
+  * *Enables/Disables all Infinite Resources.*
+* **[V]**
+  * *Enables/Disables No Clip.*
+* **[G]**
+  * *Restarts the game and cleans all stats.*
+* **[F1]**
+  * *Freezes game time
+* **[P]**
+  * *Pauses game. "/pause" analogue. In Single works the same as [F1].*
+* **[F4]**
+  * *Enables/Disables No Gravity.*
+* **[F5]**
+  * *Captures a screenshot.*
+
+***
+
+### Chat
+* **Logger**
+  * *Chat will be logged in DATA/chat.txt*
+* **Space after ":"**
+  * *It looks much better, trust me.*
+
+***
 
 ### Server
-* Auto-reconnect
+* **Auto-Reconnect**
   * *If you will be disconnected*
-### UI
-* AHSS damage speedometer
-> Both single and double shoot
-* FPS counter
-* UI hiding
-  * *buged :<*
+
+***
+
+### Unsorted
+* **AHSS Damage Speedometer**
+  * *Both single and double shoot.*
+* **Offline Mode**
+  * *Bottom center button in the Multiplayer.*
+* **Better Camera Control**
+  * *Join spectator mode "/specmode" and press M.*
+* **Nickname & Guildname auto-filling on launch**
+  * *If you have already save your account info it will be filled on launch.*
+* ****
