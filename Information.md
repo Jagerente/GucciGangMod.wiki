@@ -157,5 +157,5 @@
 * **Better Camera Control**
   * *Join spectator mode "/specmode" and press M.*
 * **Nickname & Guildname auto-filling on launch**
-  * *If you have already save your account info it will be filled on launch.*
+  * *If you have already saved your account info it will be filled on launch.*
 * ****
