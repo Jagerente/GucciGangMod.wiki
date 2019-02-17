@@ -55,7 +55,7 @@
 ##### Skins
 ###### Human
   * **Increased sets count**
-    * *Now you have 5 sets. Why not infinite? I'm a lazy ass. ❤️*
+    * *Now you have 5 sets. Why not unlimited? I'm a lazy ass. ❤️*
   * **Rename feature.**
     * *Name each set as you want. "My best skin set in the worse mod" for example!*
   * **Better blade trails.**
