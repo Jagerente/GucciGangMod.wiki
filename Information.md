@@ -114,6 +114,8 @@
   * *Explains itself.*
 * **/clean or /clear**
   * *Cleans your chat. Add one more "/" to clean all chat.*
+* **/aso damage**
+  * *Sets ASO settings on the server.*
 
 ***
 
