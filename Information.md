@@ -136,6 +136,8 @@
 ***
 
 ### Chat
+* **Appearance control**
+  * *Check [Game Settings](#game-settings).*
 * **Logger**
   * *Chat will be logged in DATA/chat.txt*
 * **Space after ":"**
