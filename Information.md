@@ -1,6 +1,6 @@
 # GucciGangMod
 ![Art by Bishop](https://i.imgur.com/72NvqqP.png)
-> Here you can find all changes i did of all time with full description of all features.
+> Latest version is v4.2.22
 ## Features
 ### GUI
 #### Loading screen
