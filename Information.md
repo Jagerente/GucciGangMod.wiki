@@ -1,6 +1,6 @@
 # GucciGangMod
 ![Art by Bishop](https://i.imgur.com/72NvqqP.png)
-> Latest version is v4.2.22
+> Latest version is v4.2.24
 ## Features
 ### GUI
 #### Loading screen
@@ -168,3 +168,5 @@
   * *If you have already saved your account info it will be filled on launch.*
 * **Disabled suicide deaths count**
   * *If you die by suicide, death will not be added to your stats.*
+* **Discord RichPresence**
+  * *Sends your game status to the Discord*
