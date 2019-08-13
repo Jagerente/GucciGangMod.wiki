@@ -165,3 +165,5 @@
   * *If you die by suicide, death will not be added to your stats.*
 * **Discord RichPresence**
   * *Sends your game status to the Discord.*
+* **Spectator mode player switcher**
+  * *You can use **[Left Arrow]/[Right Arrow]** or **[A]/[D]*** to switch between players.
