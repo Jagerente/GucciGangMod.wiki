@@ -31,6 +31,8 @@
   * *As you could notice this game has dynamic FOV which increases when you have some speed. With this feature you can set your own static FOV that will not be changed.*
 * **Infinite Resources**
   * *Explains itself.*
+* **Legacy Labels**
+  * *Makes all UI RC-like.*
 * **UI**
   * *Hides all UI. Requires restart. Bugged in Multiplayer, you need to restart after had chosen the character.*
 * **FPS Counter**
@@ -38,11 +40,19 @@
   * *Damage Feed counter from RRC. Counts your total damage for the last 8 seconds. Multiplayer/Offline only*
 * **Body Lean**
   * *Switch if off for legacy movement.*
+* **Cannon Settings**
+  * *You can spawn your own movable cannon by pressing **[G]** (default).
 ##### Server:
   * **Settigs have been sorted**
   * **Chat settings added in Misc**
+  * **Legacy Chat**
+    * **Makes chat RC-like.**
   * **Connection protocol switcher**
     * **WS - WebSocket grants you best protection so no one will be able to disconnect you.**
+  * **Control Panel added**
+    * *You can get deep information about each player and interact with them easier.*
+  * **Skin Stealler**
+    * *Steals chosen player's skin and creates new preset in Human Skins.*
 ##### Video:
 * **FPS Lock**
   * *Locks your FPS. Cannot be less than 50. Use "0" to disable it.*
@@ -78,6 +88,9 @@
   * *You can set your own light settings.*
 ##### Audio:
 * **Better audio control**
+##### Rebinds
+* **New binds**
+  * *Added custom rebinds to Misc tab.*
 ##### Bombs 
 * **Better color control**
   * *Added color pallet. It looks sick, i know.*
@@ -106,7 +119,7 @@
 * **Rename feature**
   * *As already stated before.*
 * **Fog, Ambient, Light & Particles control**
-  * *Set unique settings for each skin set.*
+  * *Set unique settings for each skin set. It also shares between mod users.*
 * **Particles**
   * *Creates beautiful particles in the air. Affects a lot your performance!*
 ***
