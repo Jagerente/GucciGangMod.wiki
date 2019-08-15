@@ -40,6 +40,8 @@
   * *Damage Feed counter from RRC. Counts your total damage for the last 8 seconds. Multiplayer/Offline only*
 * **Body Lean**
   * *Switch if off for legacy movement.*
+* **Chat Feed**
+  * *You can now show Chat Feed in separate window on the bottom right.*
 * **Cannon Settings**
   * *You can spawn your own movable cannon by pressing **[G]** (default).
 ##### Server:
@@ -47,6 +49,12 @@
   * **Chat settings added in Misc**
   * **Legacy Chat**
     * **Makes chat RC-like.**
+  * **Chat Background**
+    * *Adds customizable background to chat.*
+  * **Opacity**
+    * *The more value, the darker background.*
+  * **Cache**
+    * *The more value, the more messages you can scroll in chat. May affects your performance.*
   * **Connection protocol switcher**
     * **WS - WebSocket grants you best protection so no one will be able to disconnect you.**
   * **Control Panel added**
@@ -155,7 +163,10 @@
   * *Chat will be logged in DATA/chat.txt*
 * **Space after ":"**
   * *It looks much better, trust me.*
-
+* **Scroll**
+  * *Set how many messages to keep in Pause Menu > Server > Misc.*
+* **Background**
+  * *So now it's easier to check messages.*
 ***
 
 ### Protection
