@@ -178,7 +178,7 @@
 
 #### Skins
 ##### Human
-![Pause Menu/Human](https://i.imgur.com/KHn1Q3G.png)
+![Pause Menu/Human](https://i.imgur.com/Xl89KPB.png)
 * **Local appearance type**
   * *The only you will see your skin.*
 * **Better blade trails.**
@@ -192,9 +192,11 @@
 * **Infinite lifetime**
   * *They will never be faded.*
 * **Unlimited presets**
-* **Rename feature.**
+* **Rename feature**
 * **Copy & Paste features**
   * *You can copy all skins from one preset and then copy it to another preset.*
+* **Apply feature**
+  * **You do not need to restart anymore.**
 
 ##### Location
 ![Pause Menu/Locations](https://i.imgur.com/5YLs4PW.png)
@@ -204,6 +206,8 @@
 * **Rename feature**
 * **Export/Import feature**
   * *Stores/Restores all skins to/from the **DATA/Skins/***
+* **Apply feature**
+  * *As stated before.*
 * **Steal feature**
   * *Steals current Location skin to a new preset.*
 * **Fog, Ambient & Light control**
