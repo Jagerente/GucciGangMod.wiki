@@ -227,63 +227,60 @@
 
 ### Commands
 * **Removed /room max;/room time;ignore**
-* **/ban <id>**
-  * *Bans player.*
-* **/unban <id>**
-  * *Unbans player.*
-* **/tp <id>**
-  * *Teleports to the player.*
-* **/room time <time>**
-  * *Sets time on the server.*
-* **/room slots <count>**
-  * *Sets max slots on the server.*
-* **/room hide**
-  * *Hides server from appearing in the server list.*
-* **/room show**
-  * *Makes room visible in the server list.*
-* **/room close**
-  * *Closes Server making it unable to join and sends other players Result Table.*
-* **/room open**
-  * *Opens server so others can join now.*
-* **/reconnect**
-  * *Explains itself.*
-* **/clean**
-  * *Cleans your chat. Add one more "/" to clean all chat.*
 * **/aso damage**
   * *Sets ASO settings on the server.
 * **/aso kdr**
   * *Preserves players KDR's from disconnects*
 * **/aso racing**
   * *Racing will not restart on finish*
-* **/pause**
-  * *Pauses the game.*
-* **/unpause**
-  * *Unpauses the game.*
+* **/ban <id>**
+  * *Adds player to the ban list so that player will not be to join your server.*
+* **/unban <id>**
+  * *Removes player from the ban list.*
+* **/clean**
+  * *Cleans your chat. Add one more "/" to clean all chat.*
 * **/mute <id>**
-  * *Mutes player.*
-* **/unmute**
-  * *Unmutes player.*
+  * *Adds player to the mute list so you will not receive any messages from that player.*
+* **/unmute <id>**
+  * *Removes player from the mute list*
 * **/mutelist**
-  * *Shows muted players.*
+  * *Shows list of the muted players.*
+* **/pause**
+  * *Sets the pause on the server.*
+* **/unpause**
+  * *Removes pause from the server.*
 * **/pos**
   * *Shows your coordinates.*
+* **/reconnect**
+  * *Reconnects to the current server.*
 * **/resetkd**
-  * *Resets your stats.*
+  * *Cleans your stats.*
 * **/resetkdall**
-  * *Resets all players chat*
+  * *Cleans all players stats.*
+* **/restart**
+  * *Restarts the game*
 * **/revive <id>**
   * *Revives player.*
 * **/reviveall**
-  * *Revives all.*
-* **/restart**
-  * *Restarts the game.*
+  * *Revives all players.*
+* **/room close**
+* *Closes the server and sends Result Table to other players so no one be able to join the server.*
+* **/room hide**
+  * *Hides the server from appearing on the server list.*
+* **/room open**
+  * *Opens the server if it was closed before.*
+* **/room show**
+  * *Makes room visible on the server list.*
+* **/room slots <count>**
+  * *Sets slot on the server.*
+* **/room time <time>**
+  * *Sets time on the server.*
+* **/rules**
+  * *Shows all settings enabled on the server.*
 * **/specmode**
   * *Joins spectator mode.*
-* **/reconnect**
-  * *Reconnects to the server.*
-* **/rules**
-  * *Shows server settings.*
-***
+* **/tp <id>**
+  * *Teleports to the player.*
 
 ***
 
