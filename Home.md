@@ -313,8 +313,7 @@
 * **Discord RichPresence**
   * *Sends your game status to the Discord.*
 
-![RP](https://i.imgur.com/C1UmvK2.png)
-![RP_SP](https://i.imgur.com/2v3pUCR.png)
-![RP_MP](https://i.imgur.com/2v3pUCR.png)
+![RP](https://i.imgur.com/EMsAYuI.png)
+
 * **Spectator mode player switcher**
   * *You can use **[Left Arrow]/[Right Arrow]** or **[A]/[D]*** to switch between players.
