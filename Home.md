@@ -171,7 +171,9 @@
   * *Spawns movable cannon.*
 
 #### Bombs 
-![Pause Menu/Bombs](https://i.imgur.com/AbYgurA.png)
+![Pause Menu/Bombs](https://i.imgur.com/0EDfNJy.png)
+* **Apply feature**
+  * *Stats and color applies immediately.*
 * **Random Bomb Color**
   * *Each explode will be random color.*
 * **Color pallet**
