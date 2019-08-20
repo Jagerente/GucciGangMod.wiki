@@ -126,7 +126,7 @@
 * **Anisotropic Filtering**
   * *Increases textures quality.*
 * **Anti-Aliasing**
-  * *Improves the appearance of polygon edges, so they are not "jagged", but smoothed out on the screen.*
+  * *Improves the appearance of polygon edges, so they are not "jagged", but smoothed out on the screen. Affects your performance a lot.*
 * **Blend Weights**
   * *Number of bones that can affect a given vertex during an animation.*
 * **Mipmapping**
