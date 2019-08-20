@@ -1,6 +1,6 @@
 # GucciGangMod
 ![Art by Bishop](https://i.imgur.com/72NvqqP.png)
-> Latest version is v5.8.19
+> [Latest version is v5.8.20](https://github.com/Jagerente/GucciGangMod/releases)
 ## Features
 ### Loading Screen
 ![Loading Screen](https://i.imgur.com/cSj3prp.png)
@@ -14,7 +14,7 @@
 * **Name & Guild auto-filling**
   * *These fields will be now automatically filled on launch so you do not need to press load each time.*
 * **Name & Guild preview**
-  * *It also applies color if you use HEX color codes.*
+  * *It also applies color if you use **HEX** color codes.*
 * **Better Guild tag field**
   * *You can make multi-line guild tag by pressing **[Enter]** in that field.*
 
@@ -37,10 +37,9 @@
 ![Multiplayer/Server List](https://i.imgur.com/S2zxbTU.png)
 * **Added advanced filters**
   * *Use ';' in Key Words text field for multiple-key searching.*
-* **Added Offline mode, so you can play Multiplayer maps without internet connection.**
+* **Added Offline mode.**
+  * *Now you can play Multiplayer maps without internet connection.*
 #### Server Creation
-* **Added settings auto-save**
-  * *As stated before...*
 * **Added presets**
 
 ***
@@ -49,32 +48,32 @@
 * **Added new pages**
 * **Sorted settings**
 #### Game
-![Pause Menu/Game](https://i.imgur.com/9VTmLAJ.png)
+![Pause Menu/Game](https://i.imgur.com/jx135Xn.png)
 ##### Camera
 * **Cameras switcher**
   * *Choose cameras you will change between using Camera Change hotkey.*
 * **Static FoV**
-  * *As you could notice this game has dynamic FOV which increases when you have some speed. With this feature you can set your own static FOV that will not be changed.*
+  * *As you could notice this game has dynamic **Field of View** which increases when you have some speed. With this feature you can set your own static **FoV** that will not be changed.*
 ##### Resources
 * *Everything here explains itself.*
 ##### User Interface
 * **Legacy Labels**
-  * *Makes all UI labels RC-like.*
+  * *Makes all **UI** labels **RC-like.***
 * **Hide Everything**
-  * *Hides all UI. Requires restart.*
+  * *Hides all **UI**. Requires restart.*
 * **Damage Feed**
-  * *Damage Feed counter from RRC. Counts your total damage for the last 8 seconds. Multiplayer/Offline only*
+  * *Damage Feed counter from **RRC** but improved. Now it works in Single and counts your damage feed correct as it should do. Turn this off if you feel FPS drops.*
 ##### Misc
 * **Body Lean**
-  * *Switch if off for legacy movement.*
+  * *Switch if off for **Legacy** movement.*
 * **Chat Feed separate window**
-  * *You can now show Chat Feed in separate window on the bottom right.*
+  * *You can now show **Chat Feed** in separate window on the bottom right.*
 * **Fixed Minimap**
   * **You do not need to restart anymore to see minimap.**
 * **Added AHSS Damage speedometer**
-  * *Choose what type of shoot calculate to show under crosshair, Single, Double or Both.*
+  * *Choose what type of shot should game calculate, **Single**, **Double** or **Both**.*
 * **Cannon Settings**
-  * *You can spawn your own movable cannon by pressing **[J]** (default).
+  * *You can spawn your own movable cannon by pressing **Cannon Spawn** [Hotkey](#Rebinds).
 #### Server:
 * **All settings have been sorted.**
 ##### Titans
@@ -90,7 +89,7 @@
 * **Arrivals Announcer**
   * **It will be send announce joined and disconnected player names in chat.**
 * **Legacy Chat**
-  * **Makes chat RC-like.**
+  * Makes chat **RC-like**.
 * **Chat Background**
   * *Adds customizable background to chat.*
   * **Opacity**
@@ -100,28 +99,29 @@
 * **Chat Settings**
   * *Customize chat at your own.*
 * **Bold and Italic buttons above Welcome Message**
+  * *Adds **HTML** tags to the text area.*
 ###### Protection
 * **Anti Revive**
   * *It will kill anyone who was illegal revived.*
 * **Anti Guests**
-  * *Explains itself.*
+  * *Auto ban **GUESTS**.*
 * **Anti Abusive mods**
-  * *It will ban abusive mods users such as Tokyo Ghouls, Hyper Mega Cannon etc.*
+  * *Auto ban abusive mods users such as **Tokyo Ghouls**, **Hyper Mega Cannon** etc.*
 ###### Control Panel
-![Pause Menu/Server/Control Panel](https://i.imgur.com/C4NMtNI.png)
+![Pause Menu/Server/Control Panel](https://i.imgur.com/zA8DfIq.png)
 * **Provides deep information about all players and also grants you easier control over players and server.**
-* **Steal Skin**
-  * *Steals Skin of chosen player and stores it in Human Skins.*
+* **Request Skin**
+  * *Sends chosen player a request to get his human skin.*
 * **Hide Server**
   * *Hides server from appearing in server list.*
 * **Close Server**
-  * *Closes Server and sends other players Result Table*
+  * *Closes Server and sends other players **Result Table**.*
 
 #### Video & Audio:
 ![Pause Menu/Video & Audio](https://i.imgur.com/ZGmVTaN.png)
 ##### General
 * **FPS Lock**
-  * *Locks your FPS. Cannot be less than 60. Use "0" to disable it.*
+  * *Locks your **FPS**. Cannot be less than 60. Use "0" to disable it.*
 ##### Advanced
 * **Anisotropic Filtering**
   * *Increases textures quality.*
@@ -130,7 +130,7 @@
 * **Blend Weights**
   * *Number of bones that can affect a given vertex during an animation.*
 * **Mipmapping**
-  * *Increases skins q uality.*
+  * *Increases skins quality.*
 * **Draw Distance**
   * *How far you can see objects.*
 * **Shadow Distance**
@@ -145,30 +145,30 @@
   * *A higher number of cascades gives better quality but at the expense of processing overhead.*
 ##### Visuals
 * **Wind**
-  * *Applies Wind effect when you fly.*
+  * *Applies **Wind** effect when you fly.*
 * **Blur**
-  * *Applies Blur effect. Doesn't depend on Quality anymore.*
+  * *Applies **Blur** effect. It doesn't depends on **Quality** anymore.*
 * **Custom Ambient**
-  * *You can set your own ambient for each daytime.*
+  * *You can set your own **Ambient** for each daytime.*
 * **Custom Fog**
-  * *You can set your own fog settings.*
+  * *You can set your own **Fog** settings.*
 * **Custom Light**
-  * *You can set your own light settings.*
+  * *You can set your own **Light** settings.*
 #### Rebinds
 ##### Misc
-![Pause Menu/Rebinds](https://i.imgur.com/aDSNIfj.png)
+![Pause Menu/Rebinds](hhttps://i.imgur.com/1EcX5si.png)
 * **New binds**
-  * *Added custom rebinds to Misc tab.*
+  * *Added custom rebinds to the **Misc** tab.*
 * **Restart**
-  * *Restarts the game and clears all stats.*
+  * *Restarts the game and clears all players stats.*
 * **Screenshot**
   * *Captures a screenshot to the **DATA/Screenshots/***
 * **Infinites**
-  * *Enables/Disables Infinite gas, blades and bullets.*
+  * *Enables/Disables infinite **Gas**, **Blades** and **Bullets**.*
 * **Pause**
   * *Sets pause.*
-* **Cannon Spawn**
-  * *Spawns movable cannon.*
+* **Cannon Controls**
+  * *Movable cannon that can be configured in [Pause Menu/Game/Misc](#Game).*
 
 #### Bombs 
 ![Pause Menu/Bombs](https://i.imgur.com/0EDfNJy.png)
@@ -186,7 +186,7 @@
 * **Better blade trails.**
   * *They don't blink/glitch anymore.*
 * **Liquid appearance**
-  * *Makes them water-like.*
+  * *Makes them **Water-like**.*
 
 ![Pause Menu/Human/Blade Trails](https://i.imgur.com/lOhfyT7.png)
 * **Frame rate**
@@ -201,7 +201,7 @@
   * **You do not need to restart anymore.**
 
 ##### Location
-![Pause Menu/Locations](https://i.imgur.com/5YLs4PW.png)
+![Pause Menu/Locations](https://i.imgur.com/aV9jxwp.png)
 * **Local appearance type**
   * *The only you will see your skin. You will see it even if you are not MC.*
 * **Unlimited sets count**
@@ -210,25 +210,25 @@
   * *Stores/Restores all skins to/from the **DATA/Skins/***
 * **Apply feature**
   * *As stated before.*
-* **Steal feature**
-  * *Steals current Location skin to a new preset.*
+* **Request feature**
+  * *Sends **Master Client** a request to get current **Location Skins**.*
 * **Fog, Ambient & Light control**
   * *Set unique settings for each skin set. It also shares between mod users.*
 * **Particles**
   * *Creates beautiful particles in the air. Affects a lot your performance!*
 
 #### Custom Map
-![Pause Menu/Custom Map](https://i.imgur.com/ok48E6H.png)
+![Pause Menu/Custom Map](https://i.imgur.com/lwM0yJv.png)
 * **Unlimited sets count**
-* **Script Steal**
-  * *Steals current map script.*
+* **Request**
+  * *Sends **Master Client** a request to get his **Map Script**.*
 
 ***
 
 ### Commands
 * **Removed /room max;/room time;ignore**
 * **/aso damage**
-  * *Sets ASO settings on the server.
+  * *Sets ASO settings on the server.*
 * **/aso kdr**
   * *Preserves players KDR's from disconnects*
 * **/aso racing**
@@ -237,8 +237,10 @@
   * *Adds player to the ban list so that player will not be to join your server.*
 * **/unban <id>**
   * *Removes player from the ban list.*
-* **/clean**
+* **/clean or /clear**
   * *Cleans your chat. Add one more "/" to clean all chat.*
+* **/kick <id>**
+  * *Kicks player from the server.*
 * **/mute <id>**
   * *Adds player to the mute list so you will not receive any messages from that player.*
 * **/unmute <id>**
@@ -249,8 +251,6 @@
   * *Sets the pause on the server.*
 * **/unpause**
   * *Removes pause from the server.*
-* **/pos**
-  * *Shows your coordinates.*
 * **/reconnect**
   * *Reconnects to the current server.*
 * **/resetkd**
@@ -277,8 +277,12 @@
   * *Sets time on the server.*
 * **/rules**
   * *Shows all settings enabled on the server.*
+* **/spectate <id>**
+  * *Set spectator camera to the player.*
 * **/specmode**
   * *Joins spectator mode.*
+* **/team <num/name>**
+  * *Joins team **[0] Individual**, **[1] Cyan** or **[2] Magenta**.*
 * **/tp <id>**
   * *Teleports to the player.*
 
@@ -308,12 +312,9 @@
 ### Unsorted
 * **Better Camera Control**
   * *Join spectator mode "/specmode" and press M.*
-* **Disabled suicide deaths count**
+* **Disabled deaths by suicide count**
   * *If you die by suicide, death will not be added to your stats.*
 * **Discord RichPresence**
   * *Sends your game status to the Discord.*
 
 ![RP](https://i.imgur.com/EMsAYuI.png)
-
-* **Spectator mode player switcher**
-  * *You can use **[Left Arrow]/[Right Arrow]** or **[A]/[D]*** to switch between players.
