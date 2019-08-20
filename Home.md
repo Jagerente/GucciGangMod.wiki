@@ -156,7 +156,7 @@
   * *You can set your own **Light** settings.*
 #### Rebinds
 ##### Misc
-![Pause Menu/Rebinds](hhttps://i.imgur.com/1EcX5si.png)
+![Pause Menu/Rebinds](https://i.imgur.com/1EcX5si.png)
 * **New binds**
   * *Added custom rebinds to the **Misc** tab.*
 * **Restart**
