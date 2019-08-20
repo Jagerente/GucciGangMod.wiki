@@ -147,7 +147,7 @@
 * **Wind**
   * *Applies **Wind** effect when you fly.*
 * **Blur**
-  * *Applies **Blur** effect. It doesn't depends on **Quality** anymore.*
+  * *Applies **Blur** effect. It doesn't depend on **Quality** anymore.*
 * **Custom Ambient**
   * *You can set your own **Ambient** for each daytime.*
 * **Custom Fog**
@@ -226,7 +226,7 @@
 ***
 
 ### Commands
-* **Removed /room max;/room time;ignore**
+* **Removed /room max;**
 * **/aso damage**
   * *Sets ASO settings on the server.*
 * **/aso kdr**
@@ -237,6 +237,8 @@
   * *Adds player to the ban list so that player will not be to join your server.*
 * **/unban <id>**
   * *Removes player from the ban list.*
+* **/banlist**
+  * *Shows list of the banned players.*
 * **/clean or /clear**
   * *Cleans your chat. Add one more "/" to clean all chat.*
 * **/kick <id>**
